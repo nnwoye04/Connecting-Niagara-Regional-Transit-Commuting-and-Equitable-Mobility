@@ -1,0 +1,2 @@
+# Connecting-Niagara-Regional-Transit-Commuting-and-Equitable-Mobility
+This project examines public transit barriers, commuting patterns and equitable mobility across Niagara Region’s 12 municipalities. It integrates survey research, Census data, statistical modeling, Power BI dashboards and proposed Azure cloud architecture to deliver evidence-based recommendations for improving regional transit services.

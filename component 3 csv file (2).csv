@@ -1,0 +1,53 @@
+﻿"Main mode of commuting by commuting duration, time leaving for work, age and gender: Canada, provinces and territories, census divisions and census subdivisions",,,,,,,
+Frequency: Occasional,,,,,,,
+Table: 98-10-0458-01,,,,,,,
+Release date: 2022-11-30,,,,,,,
+"Geography: Canada, Province or territory, Census division, Census subdivision",,,,,,,
+"Universe: Employed labour force aged 15 years and over having a usual place of work or no fixed workplace address, in private households, 2021 Census — 25% Sample data",,,,,,,
+"Variable List: Main mode of commuting (11A), Time leaving for work (7), Age (15A), Gender (3), Statistics (3), Commuting duration (7)",,,,,,,
+,,,,,,,
+Geography,Niagara i2416,,,,,,
+Time leaving for work (7) 1,Total - Time leaving for work,,,,,,
+Age (15A) 2,Total - Age,,,,,,
+Gender (3) 3 4,Total - Gender,,,,,,
+Statistics (3),Count,,,,,,
+Commuting duration (7) 6,Total - Commuting duration,Less than 15 minutes,15 to 29 minutes,30 to 44 minutes,45 to 59 minutes,60 minutes and over,Average commuting duration (in minutes)
+Main mode of commuting (11A) 5,2021,2021,2021,2021,2021,2021,2021
+Total - Main mode of commuting 7,"155,445","57,515","56,145","24,460","7,420","9,905",21.8
+"Car, truck or van","143,425","51,010","53,255","23,085","6,960","9,120",22.1
+Driver (only worker in vehicle),"126,560","43,495","48,005","20,945","6,200","7,915",22.3
+Passenger (only worker in vehicle),"6,460","4,135","1,725",405,50,145,13.6
+2 or more persons shared the ride to work,"10,415","3,380","3,530","1,735",715,"1,055",25.3
+Driver with 1 or more workers,"5,595","1,540","1,870","1,035",465,690,28.1
+Passenger with 2 or more workers,"4,815","1,840","1,660",700,255,370,22.1
+Sustainable transportation,"8,895","4,350","2,340","1,160",390,655,19.7
+Public transit,"2,670",460,735,645,270,560,36.4
+Active transportation,"6,225","3,890","1,610",515,115,95,12.5
+Other method,"3,120","2,160",550,215,70,125,13.2
+,,,,,,,
+,,,,,,,
+Abbreviation notes:,,,,,,,
+,,,,,,,
+List of abbreviations and acronyms found within various Census products.,,,,,,,
+(https://www12.statcan.gc.ca/census-recensement/2021/ref/symb-ab-acr-eng.cfm),,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+iBall:,,,,,,,
+i2416,Geography name: Niagara; Geographic area type: Regional municipality; Geographic area type abbreviation: RM; Geographic level: Census division; Province or territory abbreviation: Ont.; Dissemination Geography Unique Identifier (DGUID): 2021A00033526; Alternative geographic code: 3526; Province or territory geocode: 35; Long-form total non-response rate: 3.9; Data quality flag: 00000; Data quality note: ...,,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Footnotes:,,,,,,,
+1,Time leaving for work  Time leaving for work refers to the time of day at which a person usually leaves to go to their place of work.,,,,,,
+2,"Age    'Age' refers to the age of a person (or subject) of interest at last birthday (or relative to a specified, well-defined reference date).",,,,,,
+3,"Gender  Gender refers to an individual's personal and social identity as a man, woman or non-binary person (a person who is not exclusively a man or a woman).   Gender includes the following concepts:   gender identity, which refers to the gender that a person feels internally and individually;   gender expression, which refers to the way a person presents their gender, regardless of their gender identity, through body language, aesthetic choices or accessories (e.g., clothes, hairstyle and makeup), which may have traditionally been associated with a specific gender.  A person's gender may differ from their sex at birth, and from what is indicated on their current identification or legal documents such as their birth certificate, passport or driver's licence. A person's gender may change over time.   Some people may not identify with a specific gender.",,,,,,
+4,"Given that the non-binary population is small, data aggregation to a two-category gender variable is sometimes necessary to protect the confidentiality of responses provided. In these cases, individuals in the category “non-binary persons” are distributed into the other two gender categories and are denoted by the “+” symbol.",,,,,,
+5,Main mode of commuting  Main mode of commuting refers to the main mode of transportation a person uses to travel to their place of work.,,,,,,
+6,"Commuting duration  Commuting duration refers to the length of time, in minutes, usually required by a person to travel to their place of work.",,,,,,
+7,"The census assumes that the commute to work originates from the usual place of residence, but this may not always be the case. Sometimes, respondents may be on a business trip and may have reported their place of work or main mode of commuting based on where they were working during the trip. Some persons maintain a residence close to work and commute to their home on weekends. Students often work after school at a location near their school. As a result, the data may show unusual commutes or unusual main modes of commuting.",,,,,,
+,,,,,,,
+,,,,,,,
+,,,,,,,
+"How to cite: Statistics Canada. Table 98-10-0458-01  Main mode of commuting by commuting duration, time leaving for work, age and gender: Canada, provinces and territories, census divisions and census subdivisions",,,,,,,
+https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810045801,,,,,,,
